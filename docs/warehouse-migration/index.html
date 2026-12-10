@@ -288,6 +288,7 @@
   }
 
   figure svg { display: block; width: 100%; height: auto; }
+  figure img { display: block; width: 100%; height: auto; }
   figure svg text { font-family: var(--mono); font-variant-numeric: tabular-nums; }
   figure svg text.lbl { font-family: var(--body); font-variant-numeric: normal; }
 
@@ -724,6 +725,60 @@
     </div>
   </section>
 
+  <!-- ================= 05 ================= -->
+  <section id="report">
+    <div class="finding-head">
+      <div class="finding-num">PART<br>05</div>
+      <h2>A report on top of it</h2>
+    </div>
+
+    <div class="prose">
+      <p>
+        A star schema is only worth building if something reads from it. In November 2026 I
+        put a Power BI report on these tables to see whether the model held up under a tool
+        I hadn&rsquo;t designed it for.
+      </p>
+
+      <figure>
+        <img src="powerbi-model.png" alt="Power BI model view: the batter-game fact table in the centre, joined to player, season, game, park, date and team dimensions, with the team table used twice as home team and away team." loading="lazy">
+        <figcaption>
+          The Power BI model. <code>FCT_BATTER_GAME</code> sits in the middle with the five
+          dimensions from Part 01 around it. I added a date table, and used the team dimension
+          twice, once as the home team and once as the away team, so a game can be sliced
+          from either side.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="powerbi-home-road.jpg" alt="Two bar charts of runs per game by team, at home and on the road. Colorado ranks sixth at home and last on the road." loading="lazy">
+        <figcaption>
+          Runs per game by team, at home and on the road, 2024 to 2026. Colorado is the one
+          to look at: sixth at home at about 4.9 runs a game, last on the road at about 3.5.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img src="powerbi-monthly.jpg" alt="Report page with four summary cards, a season selector and a line chart of combined runs per game by month from April to September." loading="lazy">
+        <figcaption>
+          Combined runs per game by month, with a season selector. Scoring is lowest in May
+          at about 8.5 runs a game and levels off near 9 from June through August.
+        </figcaption>
+      </figure>
+
+      <p>
+        The report ran straight into the gap from Part 03. With no game-type field,
+        exhibitions showed up as a team with no name, and February games dragged the monthly
+        line up past 10 runs. I filtered the unnamed team out of the bar charts and limited
+        the line chart to April through September. That is a patch in the report. The real
+        fix is still the game-type field upstream.
+      </p>
+      <p>
+        These are images of the report and not the file itself, because the file carries rows
+        from the model&rsquo;s private warehouse.
+      </p>
+    </div>
+  </section>
+
   <!-- ================= COLOPHON ================= -->
   <footer class="colophon">
     <div>
@@ -733,6 +788,7 @@
         <li>Snowflake stage, <code>COPY INTO</code> loads, a cost-capped warehouse and a key-pair service user</li>
         <li>A dbt project: 7 staging views, 5 dimensions, 1 fact table, 29 tests</li>
         <li>A reconciliation script that runs the same checks on both ends</li>
+        <li>A Power BI report on the marts: a seven-table model and two pages</li>
       </ul>
     </div>
     <div>
