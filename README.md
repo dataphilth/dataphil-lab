@@ -9,6 +9,15 @@ and the code to recompute every number.
 
 ## Projects
 
+### NFL shadow test · pre-registered, running
+
+The pass/fail bar for a baseline NFL model, written down before its first frozen forecast:
+closing line value, independent information over the market price, and calibration, judged at
+N ≥ 200 forecasts. The backtest says it loses to the close, so the expected result is a fail.
+Interim report after the 2026 season.
+
+**[The gate](projects/nfl-shadow-test/GATE.md)**
+
 ### [Moving the warehouse](https://lab.dataphil.com/warehouse-migration/) · reconciled
 
 Seven tables of the MLB model's SQLite warehouse, **180,542 rows**, moved into Snowflake and
