@@ -19,3 +19,9 @@ A free benchmark for Denver restaurant operators built only from public data.
 `add_peer.py` (13-metro comparison). Paths inside point at the working folder used when they ran.
 
 Every figure on the page was re-checked by an independent pass before publishing (December 17, 2026).
+
+## Denver-specific update (December 17, 2026)
+
+- City sales: Colorado Department of Revenue "Retail Sales in Major Cities by Industry" (NAICS 722, 13 cities). Denver is a consolidated city and county, so its city and county figures match.
+- Denver turnover, hires and pay: U.S. Census Bureau Quarterly Workforce Indicators, bulk file `lehd.ces.census.gov/data/qwi/latest_release/co/qwi_co_rh_f_gc_n3_op_u.csv.gz`, NAICS 722, all races and ethnicities. The 2019 turnover figure uses January to September, because the fourth-quarter value counts March 2020 separations. 2025 also covers January to September.
+- Scripts: `scripts/add_local.py` (new sections) and `scripts/audit2.py` (fixes from the second independent check).
