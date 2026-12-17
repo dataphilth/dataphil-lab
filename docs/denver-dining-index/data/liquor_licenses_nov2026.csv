@@ -1,0 +1,53 @@
+table,name,city,zip,license_type,count
+active_on_premise_by_city,,Denver,,,1530
+active_on_premise_by_city,,Aurora,,,300
+active_on_premise_by_city,,Boulder,,,212
+active_on_premise_by_city,,Lakewood,,,174
+active_on_premise_by_city,,Littleton,,,167
+active_on_premise_by_city,,Westminster,,,153
+active_on_premise_by_city,,Arvada,,,110
+active_on_premise_by_city,,Centennial,,,103
+active_on_premise_by_city,,Parker,,,97
+active_on_premise_by_city,,Greenwood Village,,,91
+active_on_premise_by_city,,Golden,,,83
+active_on_premise_by_city,,Englewood,,,78
+active_on_premise_by_city,,Wheat Ridge,,,50
+active_on_premise_by_city,,Edgewater,,,18
+active_on_premise_denver_by_zip,,Denver,80202,,221
+active_on_premise_denver_by_zip,,Denver,80205,,150
+active_on_premise_denver_by_zip,,Denver,80211,,140
+active_on_premise_denver_by_zip,,Denver,80203,,107
+active_on_premise_denver_by_zip,,Denver,80206,,106
+active_on_premise_denver_by_zip,,Denver,80204,,79
+active_on_premise_denver_by_zip,,Denver,80210,,76
+active_on_premise_denver_by_zip,,Denver,80249,,72
+active_on_premise_denver_by_zip,,Denver,80209,,66
+active_on_premise_denver_by_zip,,Denver,80212,,50
+new_approved_nov2026,11:11 Elegante,Denver,80219,Tavern,1
+new_approved_nov2026,Blossom By SYC,Denver,80211,Hotel & Restaurant,1
+new_approved_nov2026,Chas Cafe,Denver,80204,Tavern,1
+new_approved_nov2026,Chili Shack,Denver,80205,Hotel & Restaurant,1
+new_approved_nov2026,DIA Korean BBQ,Denver,80249,Hotel & Restaurant,1
+new_approved_nov2026,El Tamarindo Restaurant,Denver,80220,Hotel & Restaurant,1
+new_approved_nov2026,Mariposa Denver,Denver,80204,Tavern,1
+new_approved_nov2026,Pistoleros,Denver,80239,Hotel & Restaurant,1
+new_approved_nov2026,Dove Underground,Denver,80230,Tavern,1
+new_approved_nov2026,Santana's Cantina Bar,Denver,80210,Hotel & Restaurant,1
+new_approved_nov2026,The Mulligan Room,Denver,80209,Tavern,1
+new_approved_nov2026,Vicio Social,Denver,80214,Tavern,1
+new_approved_nov2026,Aromas,Arvada,80002,Hotel & Restaurant,1
+new_approved_nov2026,The Olde Town Guild,Arvada,80002,Tavern,1
+new_approved_nov2026,Bienvenido Al Rinconsito De Carmen,Aurora,80010,Hotel & Restaurant,1
+new_approved_nov2026,Sam's Dumpling Kitchen,Aurora,80011,Hotel & Restaurant,1
+new_approved_nov2026,Second Dawn Brewing Co.,Aurora,80010,Brew Pub,1
+new_approved_nov2026,Cheba Hut,Boulder,80302,Hotel & Restaurant,1
+new_approved_nov2026,Vibe Coffee & Wine,Boulder,80301,Tavern,1
+new_approved_nov2026,Din Dumpling,Centennial,80016,Hotel & Restaurant,1
+new_approved_nov2026,Corvus Coffee Roasters / The Fox & The Raven Bakery,Englewood,80110,Hotel & Restaurant,1
+new_approved_nov2026,La Morena Family Restaurant 4,Englewood,80110,Hotel & Restaurant,1
+new_approved_nov2026,The Den,Englewood,80110,Tavern,1
+new_approved_nov2026,Western Sky Bar & Taproom,Englewood,80113,Tavern,1
+new_approved_nov2026,Dumpling Legend,Lakewood,80227,Hotel & Restaurant,1
+new_approved_nov2026,The Village at Belmar,Lakewood,80226,Hotel & Restaurant,1
+new_approved_nov2026,Westrail Tap And Tequila,Lakewood,80228,Hotel & Restaurant,1
+new_approved_nov2026,Los Dos Potrillos Mexican Restaurant II,Littleton,80127,Hotel & Restaurant,1
